@@ -1,4 +1,4 @@
-# Installable world releases
+# Installable world backups
 
 Every backup can also become a release that Foundry installs with **Install World**.
 
@@ -9,7 +9,7 @@ Every backup can also become a release that Foundry installs with **Install Worl
 
 Every backup commit then carries [`src/templates/release-world.yml`](https://github.com/dxcufgb/FoundryVTT-world-backup-to-git/blob/main/src/templates/release-world.yml) as `.github/workflows/release-world.yml`, and GitHub Actions turns each push into a release of the world.
 
-## What a release holds
+## What each installable backup holds
 
 - `world.json`: the world's manifest with `version` (`<UTC date>.<run number>`, e.g. `2026.10.28.42`), `manifest` and `download` filled in, and
 - `world.zip`: the world folder with that `world.json` at the top, ready for Foundry's **Install World**.
