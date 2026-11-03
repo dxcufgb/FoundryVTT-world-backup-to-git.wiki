@@ -24,4 +24,4 @@ git -C my-campaign checkout <commit>
 
 ## From Foundry instead
 
-With [releases](Installable-World-Releases) on, Foundry's **Install World** with the world's manifest URL is the other way back: the latest backup, or any kept release.
+With [releases](Installable-World-Backups) on, Foundry's **Install World** with the world's manifest URL is the other way back: the latest backup, or any kept release.
