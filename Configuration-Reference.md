@@ -27,7 +27,7 @@
 
 - `github.repoPrefix`: a world goes to `<token owner>/<repoPrefix><world id>` unless its own `repo` (`owner/name`) says otherwise.
 - `github.createRepos`: create a missing repository (always private) on the first backup; off = a missing repository is an error.
-- `github.releases`: every backup commit also carries the workflow that builds an installable release of the world (default off; see [Installable World Releases](Installable-World-Releases)).
+- `github.releases`: every backup commit also carries the workflow that builds an installable release of the world (default off; see [Installable World Backups](Installable-World-Backups)).
 
 ### whenActive
 
