@@ -10,7 +10,7 @@
 **Using it**
 - [How a Backup Works](How-a-Backup-Works)
 - [Restoring a World](Restoring-a-World)
-- [Installable World Releases](Installable-World-Releases)
+- [Installable World Backups](Installable-World-Backups)
 - [Notifications and Daily Check](Notifications-and-Daily-Check)
 - [Automatic Updates](Automatic-Updates)
 
