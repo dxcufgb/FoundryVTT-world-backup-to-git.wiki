@@ -45,7 +45,7 @@ The administration page is described on [Admin Page](Admin-Page).
 
 ## More
 
-- [Installable World Releases](Installable-World-Releases): install a backed-up world in Foundry from a manifest URL.
+- [Installable World Backups](Installable-World-Backups): install a backed-up world in Foundry from a manifest URL.
 - [Trusting the Certificate](Trusting-the-Certificate): so your browser saves the admin password.
 - [Admin Page on a Public Address](Admin-Page-on-a-Public-Address): a real certificate or a reverse proxy.
 - [Admin API](Admin-API): the JSON API for scripts.
