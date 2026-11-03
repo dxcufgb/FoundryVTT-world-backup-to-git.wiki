@@ -37,7 +37,7 @@ The cogwheel in the header opens the menu of pages (the current one is highlight
   - the token: never shown. A checkmark says one is set, and **Add new token** opens a dialog for the next one. A new token is checked with GitHub before it replaces the old one in `env`. Without a token the field is on the page.
   - **Test setup** checks the token, `git`, the data folder, the state folder, Foundry's `/api/status`, the release repository for automatic updates (public, so it is looked up without the token; if GitHub cannot be asked, that is a warning, not a failure) and every enabled world's repository: exists / will be created / cannot be pushed to / is public.
   - the repository name prefix and whether missing repositories are created.
-  - **Publish releases**: see [Installable World Releases](Installable-World-Releases).
+  - **Publish releases**: see [Installable World Backups](Installable-World-Backups).
 - **Notifications**: the recipients and the SMTP server, with a test e-mail. See [Notifications and Daily Check](Notifications-and-Daily-Check).
 - **Admin password**.
 
