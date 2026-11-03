@@ -25,7 +25,7 @@ The name in the address bar is not one the page accepts (DNS rebinding guard). A
 That is by design: the most recent slot had not run yet.
 
 **Every backup push is refused after turning on Publish releases.**
-The token lacks **Workflows: Read and write** (classic token: the `workflow` scope). See [Installable World Releases](Installable-World-Releases).
+The token lacks **Workflows: Read and write** (classic token: the `workflow` scope). See [Installable World Backups](Installable-World-Backups).
 
 **An automatic update run fails with HTTP 403/429.**
 GitHub's limit of 60 API requests an hour per IP address without a token is used up; the next run tries again. A token raises that limit; see [Automatic Updates](Automatic-Updates#token-for-updates).
