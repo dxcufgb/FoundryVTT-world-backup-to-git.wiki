@@ -10,7 +10,7 @@ The service pushes to, and creates, repositories with a GitHub token stored on t
 4. **Permissions → Repository permissions**:
    - **Contents: Read and write**, to push the backups.
    - **Administration: Read and write**, for creating repositories.
-   - **Workflows: Read and write**, with [Publish releases](Installable-World-Releases) on. GitHub refuses a push that adds or changes a workflow file without it (a classic token needs the `workflow` scope).
+   - **Workflows: Read and write**, with [Publish releases](Installable-World-Backups) on. GitHub refuses a push that adds or changes a workflow file without it (a classic token needs the `workflow` scope).
    - Nothing else. [Automatic updates](Automatic-Updates) of the service itself need no extra permission: this repository is public.
 5. Set an expiry you will remember. The admin page's **Test setup** and the [daily check](Notifications-and-Daily-Check#daily-check) warn two weeks before it runs out.
 
