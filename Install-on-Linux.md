@@ -51,12 +51,12 @@ Variables the installer reads:
 | --- | --- |
 | `FOUNDRY_BACKUP_GITHUB_TOKEN` | the GitHub token |
 | `FOUNDRY_BACKUP_ADMIN_PASSWORD` | the admin page password |
-| `FOUNDRY_BACKUP_DATA` | |
-| `FOUNDRY_BACKUP_ADMIN_PORT` | |
-| `FOUNDRY_BACKUP_ADMIN_PUBLIC_URL` | |
-| `FOUNDRY_BACKUP_FOUNDRY_URL` | |
-| `FOUNDRY_BACKUP_NOTIFY_EMAILS` | |
-| `FOUNDRY_BACKUP_SMTP_*` | |
+| `FOUNDRY_BACKUP_DATA` | the Foundry user data folder (like `--foundry-data`) |
+| `FOUNDRY_BACKUP_ADMIN_PORT` | the admin page port (default 8484) |
+| `FOUNDRY_BACKUP_ADMIN_PUBLIC_URL` | the address the admin page is reached at from outside, e.g. `https://backup.example.com:8484` |
+| `FOUNDRY_BACKUP_FOUNDRY_URL` | where Foundry answers (default `http://localhost:30000`; empty = no active-world check) |
+| `FOUNDRY_BACKUP_NOTIFY_EMAILS` | notification recipients, comma separated (first install or `--set-notify`) |
+| `FOUNDRY_BACKUP_SMTP_*` | the mail server: `_HOST`, `_PORT`, `_SECURITY` (`starttls`, `tls` or `none`), `_USER`, `_PASSWORD`, `_FROM` |
 | `UPDATER_GITHUB_TOKEN` | optional, see [Automatic Updates](Automatic-Updates#token-for-updates) |
 
 ## Installer options
@@ -70,15 +70,15 @@ Variables the installer reads:
 | `--run-as USER` | run as the Foundry user instead of `foundry-backup`, so no ACL is needed |
 | `--admin-port PORT` | the admin page port |
 | `--grant-access` | give the service user read access to the worlds folder again |
-| `--set-admin-password` | |
-| `--set-notify` | |
+| `--set-admin-password` | change the admin page password |
+| `--set-notify` | enter the e-mail settings for notifications again (also editable on the admin page) |
 | `--renew-admin-cert` | make a new certificate for the admin page |
 | `--auto-update` / `--no-auto-update` | see [Automatic Updates](Automatic-Updates) (off unless asked for) |
 | `--enable-auto-update` / `--disable-auto-update` | see [Automatic Updates](Automatic-Updates) |
-| `--check-update` | |
-| `--update-now` | |
+| `--check-update` | only check: exit 0 = up to date, 10 = newer release available, 75 = another update run holds the lock, other = error |
+| `--update-now` | install the latest release now (same path as the daily updater) |
 | `--uninstall [--purge]` | remove the service; `--purge` also deletes the settings, the local git copies and the service user (the repositories on GitHub stay) |
-| `--install-node` / `--no-install-node` | |
+| `--install-node` / `--no-install-node` | download the official Node.js 22 without asking when none is usable / never download it |
 
 ## Check that it runs
 
