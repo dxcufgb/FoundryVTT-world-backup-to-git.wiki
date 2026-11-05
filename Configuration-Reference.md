@@ -54,7 +54,7 @@ See `.env.example`. On an installed service the `env` file (`/etc/foundry-world-
 | `ADMIN_FILE` | default `admin.json` next to `CONFIG_FILE` |
 | `ENV_FILE` | the file holding `GITHUB_TOKEN`, where a token changed on the admin page is saved; default `env` next to `CONFIG_FILE` |
 | `FOUNDRY_URL` | default `http://localhost:30000`; empty = never ask whether a world is active; `foundry.url` in `config.json`, set on the admin page, wins |
-| `GIT_BIN` | |
+| `GIT_BIN` | the git command (default `git` from `PATH`) |
 | `DAILY_CHECK` | `off` turns off the [daily token check](Notifications-and-Daily-Check#daily-check) |
 | `ADMIN_PORT` | default `8484` |
 | `ADMIN_HOST` | default `0.0.0.0` |
